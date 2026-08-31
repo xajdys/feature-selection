@@ -2,6 +2,9 @@
 
 A responsive e-commerce delivery preferences selection page where customers can choose from multiple shipping and packaging options.
 
+![1](image.png)
+![2](image-1.png)
+
 ## Overview
 
 This project provides an interactive form that allows users to select their preferred delivery features for their e-commerce orders. Users can choose any combination of the available delivery options and confirm their selections.
@@ -51,6 +54,4 @@ Works on all modern browsers (Chrome, Firefox, Safari, Edge)
 - Add form validation and user feedback
 - Create backend integration for storing user preferences
 
-![1](image.png)
-![2](image-1.png)
 
