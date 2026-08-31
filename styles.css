@@ -1,0 +1,80 @@
+/* Global body styles */
+body{
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  box-sizing: border-box;
+  color: purple;
+}
+
+/* Label styles for form elements */
+label{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: black;
+}
+
+/* Feature card styling - clickable option boxes */
+.feature-card{
+  display: block;
+  margin: 30px auto;
+  padding: 40px;
+  width: 50%;
+  box-shadow: 0 0 4px 0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Custom checkbox styling */
+input[type="checkbox"]{
+  appearance: none;
+  border: 2px solid purple;
+  width: 25px;
+  height: 25px;
+  align-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Checkmark symbol when checkbox is checked */
+input[type="checkbox"]:checked::after{
+  content: "✓";
+}
+
+/* Checkbox styling when selected */
+input[type="checkbox"]:checked{
+  background-color: purple;
+  color: white;
+  text-align: center;
+  border-color: pink;
+}
+
+/* Hover effect for label cards */
+label:hover{
+  box-shadow: 0 0 5px 1px purple;
+}
+
+/* Submit button styling */
+button{
+  width: 35%;
+  padding: 15px;
+  background-color: purple;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* Button hover effect - darker shade */
+button:hover{
+  background-color: hsl(300, 100%, 30%);
+}
+
+/* Feature card styling when checkbox is checked - highlights the selected option */
+.feature-card:has(input[type="checkbox"]:checked){
+  background-color: hsl(300, 100%, 95%);
+  box-shadow: 0 0 5px 1px purple;
+}
